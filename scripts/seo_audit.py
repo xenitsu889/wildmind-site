@@ -605,7 +605,7 @@ def main():
     lines.append("**LocalBusiness schema:** Present on `contact.html`")
     lines.append("- Name: Wildmind Solutions")
     lines.append("- Email: connect@wildmindai.com")
-    lines.append("- Phone: +91-95713-55543")
+    lines.append("- Phone: +91-92274-28262")
     lines.append("- Address: Ahmedabad, Gujarat, IN (no street address)")
     lines.append("- openingHours: Mo-Sa 10:00-19:00")
     lines.append("- Missing: streetAddress, geo coordinates, areaServed (GCC)")

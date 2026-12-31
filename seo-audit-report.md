@@ -1226,7 +1226,7 @@ Priority fixes should focus on GSC verification, 404 noindex, image alt text, GC
   "name": "Wildmind Solutions",
   "url": "https://solutions.wildmindai.com",
   "email": "connect@wildmindai.com",
-  "telephone": "+91-95713-55543",
+  "telephone": "+91-92274-28262",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Ahmedabad",
@@ -1293,7 +1293,7 @@ Priority fixes should focus on GSC verification, 404 noindex, image alt text, GC
   },
   "contactPoint": {
     "@type": "ContactPoint",
-    "telephone": "+91-95713-55543",
+    "telephone": "+91-92274-28262",
     "contactType": "sales",
     "email": "connect@wildmindai.com"
   },
@@ -2933,7 +2933,7 @@ Sitemap: https://solutions.wildmindai.com/sitemap.xml
 **LocalBusiness schema:** Present on `contact.html`
 - Name: Wildmind Solutions
 - Email: connect@wildmindai.com
-- Phone: +91-95713-55543
+- Phone: +91-92274-28262
 - Address: Ahmedabad, Gujarat, IN (no street address)
 - openingHours: Mo-Sa 10:00-19:00
 - Missing: streetAddress, geo coordinates, areaServed (GCC)
