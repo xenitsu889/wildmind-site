@@ -630,39 +630,62 @@ body.drawer-open { overflow: hidden; }
 .trust-strip { padding-top: clamp(56px, 7vw, 88px); }
 .trust-label { margin-bottom: 4px; font-size: 14px; font-weight: 500; line-height: 20px; color: var(--text-mute); }
 .trust-copy p { max-width: 640px; font-size: 17px; line-height: 1.6; color: var(--text); }
-.client-logos { max-width: var(--max); margin: 32px auto 0; padding: 0 32px; }
-.client-logos-grid {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 24px;
-  align-items: center;
+/* a full-width strip that scrolls; main.js adds the second copy that closes the loop */
+.client-logos {
+  margin-top: 16px;
+  padding: 16px 0;
+  overflow: hidden;
+  mix-blend-mode: multiply;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
 }
-.client-logo-item { display: flex; align-items: center; height: 56px; }
+[data-theme="dark"] .client-logos { mix-blend-mode: screen; }
+.client-logos-track { display: flex; width: max-content; animation: logo-scroll 40s linear infinite; }
+.client-logos:hover .client-logos-track { animation-play-state: paused; }
+@keyframes logo-scroll { to { transform: translateX(-50%); } }
+.client-logos-grid { display: flex; flex: none; gap: 100px; align-items: center; padding-right: 100px; }
+.client-logo-item { display: flex; flex: none; align-items: center; justify-content: center; width: 184px; height: 72px; }
 .client-logo-item img {
-  max-width: 128px;
-  max-height: 48px;
+  max-width: 176px;
+  max-height: 64px;
   width: auto;
   height: auto;
   object-fit: contain;
   opacity: 0.72;
   filter: grayscale(1);
-  mix-blend-mode: multiply;
+  transition: opacity var(--motion-fast) var(--ease-out), filter var(--motion-fast) var(--ease-out);
 }
-[data-theme="dark"] .client-logo-item img { mix-blend-mode: screen; filter: grayscale(1) invert(1); }
+.client-logo-item:hover img { opacity: 1; filter: none; }
+[data-theme="dark"] .client-logo-item img { filter: grayscale(1) invert(1); }
+[data-theme="dark"] .client-logo-item:hover img { filter: invert(1) hue-rotate(180deg); }
 /* light artwork, the reverse of the others */
-.client-logo-item img[src*="wildmind_ai"] { filter: grayscale(1) invert(1); }
-[data-theme="dark"] .client-logo-item img[src*="wildmind_ai"] { filter: grayscale(1); }
-/* these files carry a wide empty margin, so they are drawn larger and overlap their cell */
+.client-logo-item img[src*="wildmind_ai"],
+.client-logo-item:hover img[src*="wildmind_ai"] { filter: grayscale(1) invert(1); }
+[data-theme="dark"] .client-logo-item img[src*="wildmind_ai"],
+[data-theme="dark"] .client-logo-item:hover img[src*="wildmind_ai"] { filter: grayscale(1); }
+/* these files carry a wide empty margin, so they are drawn larger */
 .client-logo-item img[src$="/4.png"],
 .client-logo-item img[src$="/9.png"],
 .client-logo-item img[src$="/11.png"],
-.client-logo-item img[src$="/14.png"] { flex: none; width: min(136px, 116%); max-width: none; max-height: none; margin-left: -8px; }
-.client-logo-item img[src*="1630661315588"] { width: 112px; height: 44px; object-fit: none; }
+.client-logo-item img[src$="/14.png"] { flex: none; width: 188px; max-width: none; max-height: none; }
+/* off-white artwork background, lifted to pure white so no box shows */
+.client-logo-item img[src*="1630661315588"] { width: 112px; height: 44px; object-fit: none; transform: scale(1.3);filter: grayscale(1) contrast(1.15) brightness(1.1); }
+[data-theme="dark"] .client-logo-item img[src*="1630661315588"] { filter: grayscale(1) contrast(1.15) brightness(1.1) invert(1); }
 @media (max-width: 900px) {
-  .client-logos { margin-top: 24px; padding: 0 20px; }
-  .client-logos-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; }
-  .client-logo-item { height: 48px; }
-  .client-logo-item img { max-width: 100%; max-height: 40px; }
+  .client-logos { margin-top: 8px; }
+  .client-logos-grid { gap: 56px; padding-right: 56px; }
+  .client-logo-item { width: 140px; height: 56px; }
+  .client-logo-item img { max-width: 136px; max-height: 48px; }
+  .client-logo-item img[src$="/4.png"],
+  .client-logo-item img[src$="/9.png"],
+  .client-logo-item img[src$="/11.png"],
+  .client-logo-item img[src$="/14.png"] { width: 144px; }
+  .client-logo-item img[src*="1630661315588"] { transform: none; }
+}
+/* visitors who turn animations off get the same logos standing still */
+@media (prefers-reduced-motion: reduce) {
+  .client-logos { max-width: var(--max); margin-inline: auto; padding-inline: 20px; -webkit-mask-image: none; mask-image: none; }
+  .client-logos-grid { flex-wrap: wrap; gap: 16px 32px; padding-right: 0; }
 }
 
 /* ----- CARDS ----- */

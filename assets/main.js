@@ -169,6 +169,21 @@
     });
   }
 
+  // The logo strip loops by showing its logos twice in one moving row
+  function initLogoStrip() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.querySelectorAll('.client-logos-grid').forEach(function (group) {
+      var track = document.createElement('div');
+      track.className = 'client-logos-track';
+      group.parentNode.insertBefore(track, group);
+      track.appendChild(group);
+      var copy = group.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      copy.querySelectorAll('img').forEach(function (img) { img.alt = ''; });
+      track.appendChild(copy);
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     var toggle = document.querySelector('.theme-toggle');
     if (toggle) {
@@ -254,5 +269,6 @@
     initFilterTabs();
     initTechExplorer();
     initFaq();
+    initLogoStrip();
   });
 })();
