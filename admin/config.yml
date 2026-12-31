@@ -71,7 +71,6 @@ collections:
       - { label: Cover image, name: coverImage, widget: image, media_folder: assets/blog, public_folder: /assets/blog }
       - { label: Cover alt text, name: coverAlt, widget: string }
       - { label: Breadcrumb label, name: breadcrumb, widget: string, required: false }
-      - { label: Hero accent (italic part), name: heroAccent, widget: string, required: false, hint: "e.g. (2026 Guide) — shown in italic in the headline" }
       - { label: Article section, name: articleSection, widget: string, required: false }
       - label: SEO keywords
         name: keywords

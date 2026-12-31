@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="description" content="Wildmind Solutions delivers custom AI development, automation, web, mobile, and SaaS solutions that help businesses innovate, scale, and grow faster." />
-<meta name="theme-color" content="#ffffff" />
+<meta name="theme-color" content="#f5f7fa" />
 <!-- SEO: Replace REPLACE_WITH_GSC_VERIFICATION_CODE before deploy. -->
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5MY8YQRD74"></script>
@@ -33,11 +33,10 @@
 <title>Wildmind Solutions: Trusted AI Development Company & Tech Partner</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css" />
-<link rel="stylesheet" href="/assets/responsive.css" />
 <link rel="stylesheet" href="/assets/css/ui-improvements.css" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.65.0/dist/tabler-icons.min.css">
 <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
 <script type="application/ld+json">
 {
@@ -71,46 +70,106 @@
 <section class="hero">
   <div class="container">
     <div class="hero-inner">
-      <h1>
-        <span class="line">AI development company</span>
-        <span class="line">built for <span class="accent-italic">real business</span></span>
-        <span class="line">outcomes.</span>
-      </h1>
-      <p class="hero-sub">
-        Wildmind Solutions is an AI development company that builds systems around specific operational problems, not generic AI transformation. We turn a business challenge into a working product: automation, a predictive model, or a customer-facing assistant.
-      </p>
-      <div class="hero-cta-row">
-        <a href="/contact" class="btn btn-primary">
-          Schedule Free Consultation
-          <span class="arrow">→</span>
-        </a>
-        <a href="#contact-form" class="btn btn-secondary">
-          Get a Custom Quote
-        </a>
+      <div class="hero-text">
+        <h1>AI development company for the systems your business runs on</h1>
+        <p class="hero-sub">Wildmind Solutions starts from one operational problem, not a generic AI transformation. We turn it into a working product: automation, a predictive model, or a customer-facing assistant.</p>
+        <div class="hero-cta-row">
+          <a href="/contact" class="btn btn-primary">Schedule a free consultation</a>
+          <a href="#contact-form" class="btn btn-secondary">Get a custom quote</a>
+        </div>
       </div>
 
-      <div class="hero-proof">
-        <div class="hero-proof-note">
-          <span class="hero-proof-kicker">Production signals</span>
-          <p>Measured systems, not pitch-deck claims.</p>
+      <!-- PartsFlow, one of our live systems, shown with sample data -->
+      <div class="product-view">
+        <div class="pv-window">
+          <div class="pv-bar">
+            <div class="pv-title">PartsFlow <span>Stock movements</span></div>
+            <span class="case-status"><span class="status-dot"></span>Live in production</span>
+          </div>
+          <table class="pv-table">
+            <thead>
+              <tr>
+                <th scope="col">Part</th>
+                <th scope="col" class="pv-type">Movement</th>
+                <th scope="col" class="pv-num">Qty</th>
+                <th scope="col">QuickBooks</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="is-selected">
+                <td class="pv-part">Ball bearing, 20 mm bore<span class="pv-sku">BRG-6204</span></td>
+                <td class="pv-type">Receipt</td>
+                <td class="pv-num">+200</td>
+                <td><span class="pv-sync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Posted</span></td>
+              </tr>
+              <tr>
+                <td class="pv-part">Oil seal, 35 mm shaft<span class="pv-sku">SEL-3552</span></td>
+                <td class="pv-type">Issue</td>
+                <td class="pv-num">−24</td>
+                <td><span class="pv-sync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Posted</span></td>
+              </tr>
+              <tr class="pv-extra">
+                <td class="pv-part">V-belt, B section<span class="pv-sku">BLT-B062</span></td>
+                <td class="pv-type">Issue</td>
+                <td class="pv-num">−6</td>
+                <td><span class="pv-sync"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Posted</span></td>
+              </tr>
+              <tr>
+                <td class="pv-part">Hydraulic return filter<span class="pv-sku">FLT-HF35</span></td>
+                <td class="pv-type">Adjustment</td>
+                <td class="pv-num">−2</td>
+                <td><span class="pv-sync pv-sync--wait"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>Queued</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="pv-post">
+            <svg class="pv-object" viewBox="0 0 80 80" role="img" aria-label="Ball bearing">
+              <defs>
+                <linearGradient id="pv-steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2f6"/><stop offset="0.35" stop-color="#aab5c2"/><stop offset="0.6" stop-color="#dfe5eb"/><stop offset="1" stop-color="#7d8a9a"/></linearGradient>
+                <radialGradient id="pv-ball" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#b9c3ce"/><stop offset="1" stop-color="#6c7988"/></radialGradient>
+              </defs>
+              <circle cx="40" cy="40" r="36" fill="none" stroke="#6c7988" stroke-width="8"/>
+              <circle cx="40" cy="40" r="36" fill="none" stroke="url(#pv-steel)" stroke-width="7"/>
+              <circle cx="40" cy="40" r="24.5" fill="none" stroke="#4a5665" stroke-width="16"/>
+              <circle cx="64.50" cy="40.00" r="6" fill="url(#pv-ball)"/><circle cx="58.77" cy="55.75" r="6" fill="url(#pv-ball)"/><circle cx="44.25" cy="64.13" r="6" fill="url(#pv-ball)"/><circle cx="27.75" cy="61.22" r="6" fill="url(#pv-ball)"/><circle cx="16.98" cy="48.38" r="6" fill="url(#pv-ball)"/><circle cx="16.98" cy="31.62" r="6" fill="url(#pv-ball)"/><circle cx="27.75" cy="18.78" r="6" fill="url(#pv-ball)"/><circle cx="44.25" cy="15.87" r="6" fill="url(#pv-ball)"/><circle cx="58.77" cy="24.25" r="6" fill="url(#pv-ball)"/>
+              <circle cx="40" cy="40" r="14.5" fill="none" stroke="#6c7988" stroke-width="7"/>
+              <circle cx="40" cy="40" r="14.5" fill="none" stroke="url(#pv-steel)" stroke-width="6"/>
+            </svg>
+            <div>
+              <div class="pv-post-label">Goods received</div>
+              <div class="pv-post-main">200 bearings at $4.80</div>
+              <div class="pv-post-sub">Receipt 2041</div>
+            </div>
+            <svg class="pv-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <div>
+              <div class="pv-post-label">Posted to QuickBooks</div>
+              <div class="pv-post-main">Inventory asset +$960.00</div>
+              <div class="pv-post-sub">No second entry by hand</div>
+            </div>
+          </div>
         </div>
-        <div class="hero-stats">
-          <div class="hero-stat">
-            <div class="num">500<span class="suffix">+</span></div>
-            <div class="lbl">Concurrent Users</div>
-          </div>
-          <div class="hero-stat">
-            <div class="num">10K<span class="suffix">+</span></div>
-            <div class="lbl">Media Assets Processed</div>
-          </div>
-          <div class="hero-stat">
-            <div class="num">40<span class="suffix">%</span></div>
-            <div class="lbl">Latency Reduction</div>
-          </div>
-          <div class="hero-stat">
-            <div class="num">6</div>
-            <div class="lbl">AI Pipelines In Production</div>
-          </div>
+        <p class="pv-caption"><span>Shown with sample data</span><a href="/projects/partsflow">How we built PartsFlow →</a></p>
+      </div>
+    </div>
+
+    <div class="hero-proof">
+      <p class="hero-proof-note">Measured on <a href="/projects/wildmind-ai">Wildmind AI</a>, our own generative AI platform</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="num">500+</div>
+          <div class="lbl">Concurrent users</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">10K+</div>
+          <div class="lbl">Media assets processed</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">40%</div>
+          <div class="lbl">Lower latency</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">6</div>
+          <div class="lbl">AI pipelines in production</div>
         </div>
       </div>
     </div>
@@ -120,46 +179,27 @@
 <!-- CLIENT STRIP -->
 <div class="trust-strip">
   <div class="container">
-    <div class="trust-header">
-      <div class="trust-copy">
-        <div class="trust-label">Trusted Technology Partner</div>
-        <p>Quietly building for teams who need working software, not theatre.</p>
-      </div>
+    <div class="trust-copy">
+      <div class="trust-label">Clients</div>
+      <p>Quietly building for teams who need working software, not theatre.</p>
     </div>
   </div>
 
-  <div class="marquee-track marquee-track--bleed" aria-label="Trusted company logos">
-    <div class="marquee-logos">
-      <div class="marquee-group">
-        <div class="client-logo-item"><img src="/assets/logos/wildmind_ai%2Blogo.png" alt="Wildmind AI logo" width="1336" height="1336" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/logos/aditya-chemicals-in.jpg" alt="Aditya Chemicals logo" width="184" height="50" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/logos/swaminarayal_logo.png" alt="Swaminarayan logo" width="500" height="500" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/Acticon Logo.png" alt="Acticon logo" width="1087" height="313" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/ADK.png" alt="ADK logo" width="2895" height="1294" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/Flocare Logo.png" alt="Flocare logo" width="1037" height="340" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/FLYBIT dynamics logo_01.png" alt="FLYBIT Dynamics logo" width="4629" height="1932" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/11.png" alt="Client logo" width="400" height="300" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/14.png" alt="Client logo" width="400" height="300" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/1630661315588.jfif.jpeg" alt="Client logo" width="200" height="200" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/4.png" alt="Client logo" width="400" height="300" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/9.png" alt="Client logo" width="400" height="300" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/logo.png" alt="Client logo" width="3000" height="2348" loading="lazy" decoding="async" /></div>
-      </div>
-      <div class="marquee-group" aria-hidden="true">
-        <div class="client-logo-item"><img src="/assets/logos/wildmind_ai%2Blogo.png" alt="" role="presentation" width="1336" height="1336" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/logos/aditya-chemicals-in.jpg" alt="" role="presentation" width="184" height="50" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/logos/swaminarayal_logo.png" alt="" role="presentation" width="500" height="500" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/Acticon Logo.png" alt="" role="presentation" width="1087" height="313" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/ADK.png" alt="" role="presentation" width="2895" height="1294" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/Flocare Logo.png" alt="" role="presentation" width="1037" height="340" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/FLYBIT dynamics logo_01.png" alt="" role="presentation" width="4629" height="1932" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/11.png" alt="" role="presentation" width="400" height="300" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/14.png" alt="" role="presentation" width="400" height="300" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/1630661315588.jfif.jpeg" alt="" role="presentation" width="200" height="200" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/4.png" alt="" role="presentation" width="400" height="300" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/9.png" alt="" role="presentation" width="400" height="300" loading="lazy" decoding="async" /></div>
-        <div class="client-logo-item"><img src="/assets/comp/logo.png" alt="" role="presentation" width="3000" height="2348" loading="lazy" decoding="async" /></div>
-      </div>
+  <div class="client-logos" aria-label="Client logos">
+    <div class="client-logos-grid">
+      <div class="client-logo-item"><img src="/assets/logos/wildmind_ai%2Blogo.png" alt="Wildmind AI logo" width="1336" height="1336" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/logos/aditya-chemicals-in.jpg" alt="Aditya Chemicals logo" width="184" height="50" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/logos/swaminarayal_logo.png" alt="Swaminarayan logo" width="500" height="500" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/Acticon Logo.png" alt="Acticon logo" width="1087" height="313" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/ADK.png" alt="ADK logo" width="2895" height="1294" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/Flocare Logo.png" alt="Flocare logo" width="1037" height="340" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/FLYBIT dynamics logo_01.png" alt="FLYBIT Dynamics logo" width="4629" height="1932" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/11.png" alt="Client logo" width="400" height="300" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/14.png" alt="Client logo" width="400" height="300" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/1630661315588.jfif.jpeg" alt="Client logo" width="200" height="200" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/4.png" alt="Client logo" width="400" height="300" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/9.png" alt="Client logo" width="400" height="300" loading="lazy" decoding="async" /></div>
+      <div class="client-logo-item"><img src="/assets/comp/logo.png" alt="Client logo" width="3000" height="2348" loading="lazy" decoding="async" /></div>
     </div>
   </div>
 </div>
@@ -168,8 +208,8 @@
 <section id="services">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow"><span class="dot"></span> AI Service Expertise</span>
-      <h2>Where our engineering depth <span class="serif-italic">actually sits.</span></h2>
+      <span class="eyebrow">AI service expertise</span>
+      <h2>Where our engineering depth actually sits</h2>
       <p>Not every "AI company" builds models. Here's the specific work we've shipped to production.</p>
     </div>
     <div class="service-grid reveal">
@@ -181,7 +221,7 @@
       </div>
 
       <div class="service-card">
-        <h3>Retrieval-Augmented Generation (RAG)</h3>
+        <h3>Retrieval-augmented generation (RAG)</h3>
         <p>Search and retrieval systems built on vector databases, so answers come from your actual documents and data, not from whatever the model happened to memorize during training.</p>
         <a href="/services/rag-development" class="service-link">Explore RAG development <span class="arrow">→</span></a>
       </div>
@@ -219,14 +259,14 @@
 <section id="industries">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow"><span class="dot"></span> Industries we serve</span>
-      <h2>Built for the sectors <span class="serif-italic">that need it most.</span></h2>
+      <span class="eyebrow">Industries we serve</span>
+      <h2>Built for the sectors that need it most</h2>
     </div>
     <div class="industry-grid reveal">
 
       <a href="/industries/healthcare" class="industry-card">
         <div class="ind-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 2v20M2 12h20"/>
           </svg>
         </div>
@@ -237,7 +277,7 @@
 
       <a href="/industries/fintech" class="industry-card">
         <div class="ind-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01"/>
           </svg>
         </div>
@@ -248,7 +288,7 @@
 
       <a href="/industries/ecommerce" class="industry-card">
         <div class="ind-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
           </svg>
         </div>
@@ -259,7 +299,7 @@
 
       <a href="/industries/education" class="industry-card">
         <div class="ind-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M22 10l-10-5L2 10l10 5 10-5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/>
           </svg>
         </div>
@@ -270,7 +310,7 @@
 
       <a href="/industries/manufacturing" class="industry-card">
         <div class="ind-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4H2z"/>
           </svg>
         </div>
@@ -281,11 +321,11 @@
 
       <a href="/industries/logistics" class="industry-card">
         <div class="ind-icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
           </svg>
         </div>
-        <h3>Logistics &amp; Transportation</h3>
+        <h3>Logistics &amp; transportation</h3>
         <p>AI-powered software that improves inventory management, predicts demand, reduces delivery delays, and enhances operational efficiency.</p>
         <span class="ind-link">Explore logistics &amp; transportation <span class="arrow">→</span></span>
       </a>
@@ -298,34 +338,34 @@
 <section id="why">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow"><span class="dot"></span> Why Wildmind</span>
-      <h2>What makes <span class="serif-italic">Wildmind Solutions</span> different</h2>
-      <p>We combine AI expertise, strategic thinking, and modern engineering to build intelligent solutions that deliver measurable business value and long-term success.</p>
+      <span class="eyebrow">Why Wildmind</span>
+      <h2>What makes Wildmind Solutions different</h2>
+      <p>One team for the AI and the software around it, working from your goals and your data.</p>
     </div>
     <div class="diff-grid reveal">
       <div class="diff-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span>Business-First AI Strategy</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <span>Business-first AI strategy</span>
       </div>
       <div class="diff-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span>Custom Solutions Built Around Your Goals</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <span>Custom solutions built around your goals</span>
       </div>
       <div class="diff-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span>Experienced AI &amp; Software Specialists</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <span>Experienced AI &amp; software specialists</span>
       </div>
       <div class="diff-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span>Secure, Scalable &amp; Future-Ready Development</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <span>Secure, scalable development</span>
       </div>
       <div class="diff-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span>Transparent Communication &amp; Agile Delivery</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <span>Transparent communication &amp; agile delivery</span>
       </div>
       <div class="diff-item">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        <span>Continuous Support &amp; Performance Optimization</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <span>Continuous support &amp; performance optimization</span>
       </div>
     </div>
   </div>
@@ -337,10 +377,10 @@
     <div class="contact-grid reveal">
 
       <div class="contact-info">
-        <span class="eyebrow"><span class="dot"></span> Let's build together</span>
-        <h2>Bring your AI vision to life with <span class="serif-italic">the right technology partner.</span></h2>
-        <p>Work with a team of AI engineers, solution architects, and technology consultants dedicated to building intelligent, scalable, and future-ready solutions. Whether you're looking to develop a custom AI application, automate business processes, integrate machine learning, or modernize your existing systems, we help transform your ideas into measurable business outcomes.</p>
-        <p>Tell us about your project, and our experts will connect with you to understand your goals, discuss the best approach, and create a roadmap tailored to your business needs.</p>
+        <span class="eyebrow">Let's build together</span>
+        <h2>Tell us what you want to build</h2>
+        <p>You'll work with AI engineers, solution architects, and technology consultants. It can be a custom AI application, a process to automate, machine learning inside a product you already have, or an older system that needs modernizing.</p>
+        <p>We'll read what you send, get in touch to understand the goal, and come back with an approach and a plan for your business.</p>
       </div>
 
       <div class="form-card">
@@ -378,15 +418,12 @@
               <textarea id="message" name="message" placeholder="A few sentences is enough. The problem you're solving, who it's for, and any constraints you already know about."></textarea>
             </div>
           </div>
-          <button type="submit" id="home-submit-btn" class="btn btn-primary form-submit-btn">
-            Get a Custom Quote
-            <span class="arrow">→</span>
-          </button>
+          <button type="submit" id="home-submit-btn" class="btn btn-primary form-submit-btn">Get a custom quote</button>
           <p class="form-disclaimer">By submitting, you agree to be contacted by Wildmind Solutions. We don't share your details.</p>
         </form>
 
         <div id="home-form-success" class="form-success" hidden>
-          <h3>Message sent.</h3>
+          <h3>Message sent</h3>
           <p>Thanks. We'll reply within one business day.</p>
         </div>
 
@@ -402,95 +439,85 @@
   <div class="container">
     <div class="section-head tech-section-head reveal">
       <div class="tech-head-left">
-        <span class="eyebrow"><span class="dot"></span> Technology Expertise</span>
-        <h2>Technologies and platforms <span class="serif-italic">we use.</span></h2>
+        <span class="eyebrow">Technology expertise</span>
+        <h2>Technologies and platforms we use</h2>
       </div>
-      <p>Our certified experts are skilled across every corner of modern technology, from AI/ML frameworks to scalable cloud solutions.</p>
+      <p>What we build with, from AI and machine learning frameworks to cloud, data, and web.</p>
     </div>
 
     <div class="tech-explorer reveal" data-tech-explorer>
       <div class="tech-tabs" role="tablist">
-        <button type="button" class="tech-tab is-active" data-tech-tab="ai-ml" role="tab" aria-selected="true">
-          AI &amp; Machine Learning <span class="arrow">→</span>
-        </button>
-        <button type="button" class="tech-tab" data-tech-tab="cloud-devops" role="tab" aria-selected="false">
-          Cloud &amp; DevOps <span class="arrow">→</span>
-        </button>
-        <button type="button" class="tech-tab" data-tech-tab="data-engineering" role="tab" aria-selected="false">
-          Data Engineering <span class="arrow">→</span>
-        </button>
-        <button type="button" class="tech-tab" data-tech-tab="fullstack" role="tab" aria-selected="false">
-          Fullstack Development <span class="arrow">→</span>
-        </button>
-        <button type="button" class="tech-tab" data-tech-tab="platforms" role="tab" aria-selected="false">
-          Platforms <span class="arrow">→</span>
-        </button>
+        <button type="button" class="tech-tab is-active" data-tech-tab="ai-ml" role="tab" aria-selected="true">AI &amp; machine learning</button>
+        <button type="button" class="tech-tab" data-tech-tab="cloud-devops" role="tab" aria-selected="false">Cloud &amp; DevOps</button>
+        <button type="button" class="tech-tab" data-tech-tab="data-engineering" role="tab" aria-selected="false">Data engineering</button>
+        <button type="button" class="tech-tab" data-tech-tab="fullstack" role="tab" aria-selected="false">Fullstack development</button>
+        <button type="button" class="tech-tab" data-tech-tab="platforms" role="tab" aria-selected="false">Platforms</button>
       </div>
 
       <div class="tech-panels">
 
         <div class="tech-panel is-active" data-tech-panel="ai-ml" role="tabpanel">
           <div class="tech-grid">
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/langchain" alt="" loading="lazy" onerror="techIconFallback(this,'langchain','LC')" /></div><span class="tech-name">LangChain</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/openai" alt="" loading="lazy" onerror="techIconFallback(this,'openai','AI')" /></div><span class="tech-name">OpenAI GPT-4</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/anthropic" alt="" loading="lazy" onerror="techIconFallback(this,'anthropic','C')" /></div><span class="tech-name">Claude / Anthropic</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/pytorch" alt="" loading="lazy" onerror="techIconFallback(this,'pytorch','Py')" /></div><span class="tech-name">PyTorch</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/googlegemini" alt="" loading="lazy" onerror="techIconFallback(this,'googlegemini','G')" /></div><span class="tech-name">Google Gemini</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/langchain.svg" alt="" loading="lazy" onerror="techIconFallback(this,'langchain','LC')" /></div><span class="tech-name">LangChain</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/openai.svg" alt="" loading="lazy" onerror="techIconFallback(this,'openai','AI')" /></div><span class="tech-name">OpenAI GPT-4</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/anthropic.svg" alt="" loading="lazy" onerror="techIconFallback(this,'anthropic','C')" /></div><span class="tech-name">Claude / Anthropic</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/pytorch.svg" alt="" loading="lazy" onerror="techIconFallback(this,'pytorch','Py')" /></div><span class="tech-name">PyTorch</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlegemini.svg" alt="" loading="lazy" onerror="techIconFallback(this,'googlegemini','G')" /></div><span class="tech-name">Google Gemini</span></div>
             <div class="tech-card"><div class="tech-icon"><span class="tech-fallback"><i class="ti ti-eye" aria-hidden="true"></i></span></div><span class="tech-name">Computer Vision</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/tensorflow" alt="" loading="lazy" onerror="techIconFallback(this,'tensorflow','TF')" /></div><span class="tech-name">TensorFlow</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/huggingface" alt="" loading="lazy" onerror="techIconFallback(this,'huggingface','HF')" /></div><span class="tech-name">Hugging Face</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/tensorflow.svg" alt="" loading="lazy" onerror="techIconFallback(this,'tensorflow','TF')" /></div><span class="tech-name">TensorFlow</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/huggingface.svg" alt="" loading="lazy" onerror="techIconFallback(this,'huggingface','HF')" /></div><span class="tech-name">Hugging Face</span></div>
           </div>
         </div>
 
         <div class="tech-panel" data-tech-panel="cloud-devops" role="tabpanel">
           <div class="tech-grid">
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/amazonaws" alt="" loading="lazy" onerror="techIconFallback(this,'amazonaws','AWS')" /></div><span class="tech-name">AWS</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/microsoftazure" alt="" loading="lazy" onerror="techIconFallback(this,'microsoftazure','Az')" /></div><span class="tech-name">Microsoft Azure</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/googlecloud" alt="" loading="lazy" onerror="techIconFallback(this,'googlecloud','GC')" /></div><span class="tech-name">Google Cloud</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/docker" alt="" loading="lazy" onerror="techIconFallback(this,'docker','D')" /></div><span class="tech-name">Docker</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/kubernetes" alt="" loading="lazy" onerror="techIconFallback(this,'kubernetes','K8s')" /></div><span class="tech-name">Kubernetes</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/githubactions" alt="" loading="lazy" onerror="techIconFallback(this,'githubactions','GA')" /></div><span class="tech-name">GitHub Actions</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/terraform" alt="" loading="lazy" onerror="techIconFallback(this,'terraform','Tf')" /></div><span class="tech-name">Terraform</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/grafana" alt="" loading="lazy" onerror="techIconFallback(this,'grafana','Gr')" /></div><span class="tech-name">Grafana</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/amazonaws.svg" alt="" loading="lazy" onerror="techIconFallback(this,'amazonaws','AWS')" /></div><span class="tech-name">AWS</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/microsoftazure.svg" alt="" loading="lazy" onerror="techIconFallback(this,'microsoftazure','Az')" /></div><span class="tech-name">Microsoft Azure</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/googlecloud.svg" alt="" loading="lazy" onerror="techIconFallback(this,'googlecloud','GC')" /></div><span class="tech-name">Google Cloud</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/docker.svg" alt="" loading="lazy" onerror="techIconFallback(this,'docker','D')" /></div><span class="tech-name">Docker</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/kubernetes.svg" alt="" loading="lazy" onerror="techIconFallback(this,'kubernetes','K8s')" /></div><span class="tech-name">Kubernetes</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/githubactions.svg" alt="" loading="lazy" onerror="techIconFallback(this,'githubactions','GA')" /></div><span class="tech-name">GitHub Actions</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/terraform.svg" alt="" loading="lazy" onerror="techIconFallback(this,'terraform','Tf')" /></div><span class="tech-name">Terraform</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/grafana.svg" alt="" loading="lazy" onerror="techIconFallback(this,'grafana','Gr')" /></div><span class="tech-name">Grafana</span></div>
           </div>
         </div>
 
         <div class="tech-panel" data-tech-panel="data-engineering" role="tabpanel">
           <div class="tech-grid">
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/postgresql" alt="" loading="lazy" onerror="techIconFallback(this,'postgresql','Pg')" /></div><span class="tech-name">PostgreSQL</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/mongodb" alt="" loading="lazy" onerror="techIconFallback(this,'mongodb','Mo')" /></div><span class="tech-name">MongoDB</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/mysql" alt="" loading="lazy" onerror="techIconFallback(this,'mysql','My')" /></div><span class="tech-name">MySQL</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/redis" alt="" loading="lazy" onerror="techIconFallback(this,'redis','Re')" /></div><span class="tech-name">Redis</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/apachekafka" alt="" loading="lazy" onerror="techIconFallback(this,'apachekafka','Ka')" /></div><span class="tech-name">Apache Kafka</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/apacheairflow" alt="" loading="lazy" onerror="techIconFallback(this,'apacheairflow','Af')" /></div><span class="tech-name">Apache Airflow</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/elasticsearch" alt="" loading="lazy" onerror="techIconFallback(this,'elasticsearch','Es')" /></div><span class="tech-name">Elasticsearch</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/snowflake" alt="" loading="lazy" onerror="techIconFallback(this,'snowflake','Sf')" /></div><span class="tech-name">Snowflake</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/postgresql.svg" alt="" loading="lazy" onerror="techIconFallback(this,'postgresql','Pg')" /></div><span class="tech-name">PostgreSQL</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mongodb.svg" alt="" loading="lazy" onerror="techIconFallback(this,'mongodb','Mo')" /></div><span class="tech-name">MongoDB</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/mysql.svg" alt="" loading="lazy" onerror="techIconFallback(this,'mysql','My')" /></div><span class="tech-name">MySQL</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/redis.svg" alt="" loading="lazy" onerror="techIconFallback(this,'redis','Re')" /></div><span class="tech-name">Redis</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/apachekafka.svg" alt="" loading="lazy" onerror="techIconFallback(this,'apachekafka','Ka')" /></div><span class="tech-name">Apache Kafka</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/apacheairflow.svg" alt="" loading="lazy" onerror="techIconFallback(this,'apacheairflow','Af')" /></div><span class="tech-name">Apache Airflow</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/elasticsearch.svg" alt="" loading="lazy" onerror="techIconFallback(this,'elasticsearch','Es')" /></div><span class="tech-name">Elasticsearch</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/snowflake.svg" alt="" loading="lazy" onerror="techIconFallback(this,'snowflake','Sf')" /></div><span class="tech-name">Snowflake</span></div>
           </div>
         </div>
 
         <div class="tech-panel" data-tech-panel="fullstack" role="tabpanel">
           <div class="tech-grid">
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/react" alt="" loading="lazy" onerror="techIconFallback(this,'react','R')" /></div><span class="tech-name">React</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/nextdotjs" alt="" loading="lazy" onerror="techIconFallback(this,'nextdotjs','N')" /></div><span class="tech-name">Next.js</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/nodedotjs" alt="" loading="lazy" onerror="techIconFallback(this,'nodedotjs','No')" /></div><span class="tech-name">Node.js</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/angular" alt="" loading="lazy" onerror="techIconFallback(this,'angular','An')" /></div><span class="tech-name">Angular</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/vuedotjs" alt="" loading="lazy" onerror="techIconFallback(this,'vuedotjs','Vu')" /></div><span class="tech-name">Vue.js</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/flutter" alt="" loading="lazy" onerror="techIconFallback(this,'flutter','Fl')" /></div><span class="tech-name">Flutter</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/typescript" alt="" loading="lazy" onerror="techIconFallback(this,'typescript','TS')" /></div><span class="tech-name">TypeScript</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/python" alt="" loading="lazy" onerror="techIconFallback(this,'python','Py')" /></div><span class="tech-name">Python</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/react.svg" alt="" loading="lazy" onerror="techIconFallback(this,'react','R')" /></div><span class="tech-name">React</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/nextdotjs.svg" alt="" loading="lazy" onerror="techIconFallback(this,'nextdotjs','N')" /></div><span class="tech-name">Next.js</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/nodedotjs.svg" alt="" loading="lazy" onerror="techIconFallback(this,'nodedotjs','No')" /></div><span class="tech-name">Node.js</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/angular.svg" alt="" loading="lazy" onerror="techIconFallback(this,'angular','An')" /></div><span class="tech-name">Angular</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vuedotjs.svg" alt="" loading="lazy" onerror="techIconFallback(this,'vuedotjs','Vu')" /></div><span class="tech-name">Vue.js</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/flutter.svg" alt="" loading="lazy" onerror="techIconFallback(this,'flutter','Fl')" /></div><span class="tech-name">Flutter</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/typescript.svg" alt="" loading="lazy" onerror="techIconFallback(this,'typescript','TS')" /></div><span class="tech-name">TypeScript</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/python.svg" alt="" loading="lazy" onerror="techIconFallback(this,'python','Py')" /></div><span class="tech-name">Python</span></div>
           </div>
         </div>
 
         <div class="tech-panel" data-tech-panel="platforms" role="tabpanel">
           <div class="tech-grid">
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/vercel" alt="" loading="lazy" onerror="techIconFallback(this,'vercel','Ve')" /></div><span class="tech-name">Vercel</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/supabase" alt="" loading="lazy" onerror="techIconFallback(this,'supabase','Su')" /></div><span class="tech-name">Supabase</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/firebase" alt="" loading="lazy" onerror="techIconFallback(this,'firebase','Fb')" /></div><span class="tech-name">Firebase</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/cloudflare" alt="" loading="lazy" onerror="techIconFallback(this,'cloudflare','Cf')" /></div><span class="tech-name">Cloudflare</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/stripe" alt="" loading="lazy" onerror="techIconFallback(this,'stripe','St')" /></div><span class="tech-name">Stripe</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/shopify" alt="" loading="lazy" onerror="techIconFallback(this,'shopify','Sh')" /></div><span class="tech-name">Shopify</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/salesforce" alt="" loading="lazy" onerror="techIconFallback(this,'salesforce','Sf')" /></div><span class="tech-name">Salesforce</span></div>
-            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.simpleicons.org/hubspot" alt="" loading="lazy" onerror="techIconFallback(this,'hubspot','Hs')" /></div><span class="tech-name">HubSpot</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vercel.svg" alt="" loading="lazy" onerror="techIconFallback(this,'vercel','Ve')" /></div><span class="tech-name">Vercel</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/supabase.svg" alt="" loading="lazy" onerror="techIconFallback(this,'supabase','Su')" /></div><span class="tech-name">Supabase</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/firebase.svg" alt="" loading="lazy" onerror="techIconFallback(this,'firebase','Fb')" /></div><span class="tech-name">Firebase</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/cloudflare.svg" alt="" loading="lazy" onerror="techIconFallback(this,'cloudflare','Cf')" /></div><span class="tech-name">Cloudflare</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/stripe.svg" alt="" loading="lazy" onerror="techIconFallback(this,'stripe','St')" /></div><span class="tech-name">Stripe</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/shopify.svg" alt="" loading="lazy" onerror="techIconFallback(this,'shopify','Sh')" /></div><span class="tech-name">Shopify</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/salesforce.svg" alt="" loading="lazy" onerror="techIconFallback(this,'salesforce','Sf')" /></div><span class="tech-name">Salesforce</span></div>
+            <div class="tech-card"><div class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/hubspot.svg" alt="" loading="lazy" onerror="techIconFallback(this,'hubspot','Hs')" /></div><span class="tech-name">HubSpot</span></div>
           </div>
         </div>
 
@@ -506,16 +533,15 @@
     <div class="process-layout reveal">
 
       <div class="process-anchor">
-        <span class="eyebrow"><span class="dot"></span> How we work</span>
-        <h2 class="process-headline">Our development<br><span class="serif-italic">process.</span></h2>
+        <span class="eyebrow">How we work</span>
+        <h2 class="process-headline">Our development process</h2>
         <p class="process-anchor-sub">Senior-led, sprint-based delivery with weekly demos and full transparency.</p>
       </div>
 
-      <div class="process-steps reveal reveal-stagger">
+      <div class="process-steps reveal">
         <div class="process-step">
           <div class="process-step-meta">
             <span class="process-step-num">01</span>
-            <span class="process-step-phase">Discover</span>
           </div>
           <h4>Discover</h4>
           <p>We start with your objectives, current workflows, and data, not a generic discovery checklist. This tells us whether AI is actually the right tool for the problem, and where.</p>
@@ -523,7 +549,6 @@
         <div class="process-step">
           <div class="process-step-meta">
             <span class="process-step-num">02</span>
-            <span class="process-step-phase">Strategize</span>
           </div>
           <h4>Strategize</h4>
           <p>Our team defines the right AI architecture, chooses the most effective models for your use case, and develops an integration plan that aligns with your current technology stack.</p>
@@ -531,7 +556,6 @@
         <div class="process-step">
           <div class="process-step-meta">
             <span class="process-step-num">03</span>
-            <span class="process-step-phase">Develop</span>
           </div>
           <h4>Develop</h4>
           <p>We develop your solution in agile sprints with clear weekly progress, ensuring transparency and continuous delivery throughout the project.</p>
@@ -539,9 +563,8 @@
         <div class="process-step">
           <div class="process-step-meta">
             <span class="process-step-num">04</span>
-            <span class="process-step-phase">Optimize &amp; Scale</span>
           </div>
-          <h4>Optimize &amp; Scale</h4>
+          <h4>Optimize &amp; scale</h4>
           <p>After launch, we help your AI solution grow with your business through continuous monitoring, model improvements, and new capabilities driven by evolving requirements.</p>
         </div>
       </div>
@@ -554,8 +577,8 @@
 <section id="work">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow"><span class="dot"></span> Case studies</span>
-      <h2>Things we've built, <span class="serif-italic">live in production.</span></h2>
+      <span class="eyebrow">Case studies</span>
+      <h2>Things we've built, live in production</h2>
       <p>From a full-stack AI platform serving 500+ concurrent users, to multi-ledger accounting sync, spare-parts inventory, enterprise QMS, and museum-grade AI: each project shipped end-to-end by our team.</p>
     </div>
     <div class="project-gallery reveal">
@@ -565,72 +588,72 @@
         </div>
         <div class="project-tile-copy">
           <div class="project-tile-meta">
-            <span>Generative AI Platform</span>
-            <span>Live product</span>
+            <span>Generative AI platform</span>
+            <span class="case-status"><span class="status-dot"></span>Live in production</span>
           </div>
           <h3>Wildmind AI</h3>
           <p>Multi-model orchestration infrastructure for creative generation.</p>
-          <span class="case-cta">Explore Project <span class="arrow">→</span></span>
+          <span class="case-cta">Explore project <span class="arrow">→</span></span>
         </div>
       </a>
 
-      <a href="/projects/unified-accounting" class="project-tile project-tile--ops">
+      <a href="/projects/unified-accounting" class="project-tile">
         <div class="project-tile-visual" aria-hidden="true">
 <img src="/assets/projects/unified_accounting.png" alt="Unified Accounting Integration multi-platform sync diagram" class="project-tile-shot" width="1200" height="750" loading="lazy" decoding="async" />
         </div>
         <div class="project-tile-copy">
           <div class="project-tile-meta">
             <span>FinTech · Accounting</span>
-            <span>Enterprise</span>
+            <span class="case-status"><span class="status-dot"></span>Live in production</span>
           </div>
           <h3>Unified Accounting</h3>
           <p>Multi-ledger sync across 12+ accounting and ERP platforms.</p>
-          <span class="case-cta">Explore Project <span class="arrow">→</span></span>
+          <span class="case-cta">Explore project <span class="arrow">→</span></span>
         </div>
       </a>
 
-      <a href="/projects/partsflow" class="project-tile project-tile--ops">
+      <a href="/projects/partsflow" class="project-tile">
         <div class="project-tile-visual" aria-hidden="true">
 <img src="/assets/projects/partsflow.png" alt="PartsFlow spare parts inventory dashboard" class="project-tile-shot" width="1200" height="750" loading="lazy" decoding="async" />
         </div>
         <div class="project-tile-copy">
           <div class="project-tile-meta">
             <span>FinTech · Inventory</span>
-            <span>Enterprise</span>
+            <span class="case-status"><span class="status-dot"></span>Live in production</span>
           </div>
           <h3>PartsFlow</h3>
           <p>Spare-parts inventory for 5,000+ SKUs with live QuickBooks sync.</p>
-          <span class="case-cta">Explore Project <span class="arrow">→</span></span>
+          <span class="case-cta">Explore project <span class="arrow">→</span></span>
         </div>
       </a>
 
-      <a href="/projects/aditya-chemicals" class="project-tile project-tile--ops">
+      <a href="/projects/aditya-chemicals" class="project-tile">
         <div class="project-tile-visual" aria-hidden="true">
 <img src="/assets/projects/aditya_chemicals.png" alt="Aditya Chemicals AC-QMS screenshot" class="project-tile-shot" width="1200" height="750" loading="lazy" decoding="async" />
         </div>
         <div class="project-tile-copy">
           <div class="project-tile-meta">
-            <span>Quality Management</span>
-            <span>Enterprise</span>
+            <span>Quality management</span>
+            <span class="case-status"><span class="status-dot"></span>Live in production</span>
           </div>
           <h3>Aditya Chemicals</h3>
           <p>ICH Q7-compliant AC-QMS: enforced SPEC → COA workflow and full audit trail.</p>
-          <span class="case-cta">Explore Project <span class="arrow">→</span></span>
+          <span class="case-cta">Explore project <span class="arrow">→</span></span>
         </div>
       </a>
 
-      <a href="/projects/vachanamrut-ai" class="project-tile project-tile--heritage">
+      <a href="/projects/vachanamrut-ai" class="project-tile">
         <div class="project-tile-visual" aria-hidden="true">
 <img src="/assets/projects/vachanamrut.png" alt="Vachanamrut AI museum installation screenshot" class="project-tile-shot" width="1200" height="750" loading="lazy" decoding="async" />
         </div>
         <div class="project-tile-copy">
           <div class="project-tile-meta">
-            <span>Cultural Heritage AI</span>
-            <span>Enterprise</span>
+            <span>Cultural heritage AI</span>
+            <span class="case-status"><span class="status-dot"></span>Running in a museum</span>
           </div>
           <h3>Vachanamrut AI</h3>
           <p>Conversational sacred-text experience for a live heritage museum.</p>
-          <span class="case-cta">Explore Project <span class="arrow">→</span></span>
+          <span class="case-cta">Explore project <span class="arrow">→</span></span>
         </div>
       </a>
     </div>
@@ -642,8 +665,8 @@
 <section id="blog">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow"><span class="dot"></span> From the blog</span>
-      <h2>Notes from <span class="serif-italic">the engineering team.</span></h2>
+      <span class="eyebrow">From the blog</span>
+      <h2>Notes from the engineering team</h2>
     </div>
     <div class="blog-grid reveal">
       <a href="/blog/ai-development-company-dubai" class="blog-card">
@@ -676,7 +699,7 @@
         </div>
       </a>
     </div>
-    <p class="services-hire-cta reveal">Read more from the team <a href="/blog">Visit the blog →</a></p>
+    <p class="services-hire-cta reveal">More from the team: <a href="/blog">Visit the blog →</a></p>
   </div>
 </section>
 
@@ -686,31 +709,24 @@
     <div class="cta-inner reveal">
 
       <div class="cta-text">
-        <span class="eyebrow"><span class="dot"></span> Let's build something</span>
-        <h2 class="cta-headline">
-          Ready to build<br>
-          intelligent AI<br>
-          <span class="serif-italic">solutions?</span>
-        </h2>
-        <p class="cta-sub">Partner with Wildmind Solutions to build intelligent AI applications, automate workflows, and drive digital transformation. We help turn your ideas into scalable, high-impact solutions that accelerate business growth.</p>
+        <span class="eyebrow">Let's build something</span>
+        <h2 class="cta-headline">Ready to put AI to work in your business?</h2>
+        <p class="cta-sub">Bring us a process that takes too long, or an idea you want to test. We'll help you turn it into an AI application, an automated workflow, or a working product.</p>
       </div>
 
       <div class="cta-action">
-        <a href="/contact" class="btn btn-primary cta-btn">
-          Book a Call
-          <span class="arrow">→</span>
-        </a>
+        <a href="/contact" class="btn btn-primary">Book a call</a>
         <p class="cta-aside">No discovery theatre. We listen, map the problem, and tell you where software can actually move the needle.</p>
         <div class="cta-contact-list">
           <a href="mailto:connect@wildmindai.com" class="cta-contact-item">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
               <polyline points="22,6 12,13 2,6"/>
             </svg>
             connect@wildmindai.com
           </a>
           <a href="tel:+919227428262" class="cta-contact-item">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
             </svg>
             +91 92274 28262
@@ -792,7 +808,7 @@
         successMsg.hidden = false;
       }, function (error) {
         btn.disabled = false;
-        btn.innerHTML = 'Get a Custom Quote <span class="arrow">→</span>';
+        btn.textContent = 'Get a custom quote';
         errorMsg.hidden = false;
         errorMsg.textContent = 'Something went wrong. Please email us directly at connect@wildmindai.com';
         console.error('EmailJS error:', error);

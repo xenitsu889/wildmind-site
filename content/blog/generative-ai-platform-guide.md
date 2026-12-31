@@ -22,7 +22,6 @@ cardTag: AI Engineering · Enterprise
 coverImage: /assets/BLOGS/BLOG-2.png
 coverAlt: What it takes to build a generative AI platform — technical guide
 breadcrumb: Generative AI Platform
-heroAccent: Generative AI Platform?
 articleSection: AI Engineering
 keywords:
   - generative AI platform
@@ -50,13 +49,13 @@ Every week, someone asks us how hard it is to "build something like Midjourney" 
 
 This article is a technical reality check. If you're a founder, CTO, or product leader planning a generative AI product, here's what you're actually signing up for — and where teams underestimate the effort.
 
-## It's Not Just an API Wrapper
+## It's not just an API wrapper
 
 The demo version of a generative AI product is deceptively simple: a text box, a button, a call to OpenAI or Stability, display the result. Ship that in a weekend hackathon. Then try to handle 200 users generating images simultaneously, with different subscription tiers, failed jobs that need retry logic, and a model provider that changes pricing overnight.
 
 A production platform needs a product layer (auth, billing, UX), an orchestration layer (routing requests to the right model with the right parameters), an execution layer (queues, workers, storage), and an observability layer (logging, cost tracking, error alerting). Skip any one of these and you'll rebuild it under fire six months later.
 
-## The Core Architecture Layers
+## The core architecture layers
 
 ### Model orchestration and provider abstraction
 
@@ -76,25 +75,25 @@ Image and video generation aren't instant. Even fast models take seconds; video 
 
 At scale, queue depth becomes a product feature. Priority tiers for paid users, fair scheduling for free tiers, and backpressure when providers throttle you — all of this is engineering work that no API SDK gives you for free.
 
-## Infrastructure Requirements
+## Infrastructure requirements
 
 Storage is the hidden cost. Generated media adds up fast — 10,000 users each storing 50 images means millions of files. You need object storage (S3 or equivalent), CDN delivery, lifecycle policies for expired content, and thumbnail generation pipelines. Compute needs are spiky: burst capacity during peak hours, idle cost during quiet periods. Serverless workers help, but cold starts and provider-side rate limits still require careful tuning.
 
 Monitoring is non-optional. Track per-model latency, error rates, cost per generation, queue wait times, and storage growth. Set alerts before users notice degradation. We reduced average pipeline latency by 40% on Wildmind AI not through model changes, but through infrastructure optimization we only found because we were measuring everything.
 
-## Security, Compliance, and Data Handling
+## Security, compliance, and data handling
 
 Users will upload sensitive content — product photos, internal documents, personal images. Your platform needs upload validation, content moderation (automated and/or human review), secure storage with access controls, and clear data retention policies. Prompt logging is a double-edged sword: useful for debugging, dangerous if it captures PII. Design your logging strategy before launch, not after a compliance review.
 
 For enterprise clients, add SSO, role-based permissions, audit trails, and optionally private model deployments or VPC peering. These aren't phase-two features if you're selling to regulated industries — they're table stakes.
 
-## Building vs Buying Components
+## Building vs buying components
 
 Not everything needs to be custom. Auth can be Clerk or Auth0. Payments can be Stripe. Media storage can be S3 + CloudFront. But the orchestration layer, credit economy, and job pipeline are your core IP — and where most off-the-shelf tools fall short. Buy commodity infrastructure; build the parts that define your product's behavior and economics.
 
 Teams that underestimate this split often spend three months integrating a "platform" that handles auth beautifully but can't manage a multi-step generation workflow. Evaluate components against your specific modality mix, not generic feature checklists.
 
-## What Wildmind Learned Building Wildmind AI
+## What Wildmind learned building Wildmind AI
 
 We shipped six distinct generation pipelines — image, video, music, ad creative, song, and product photography — on a shared orchestration backbone. The hardest problems weren't model-related. They were credit race conditions, provider adapter maintenance, queue fairness under load, and keeping the UX responsive while jobs ran asynchronously.
 

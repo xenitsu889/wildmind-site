@@ -27,8 +27,9 @@ function escapeHtml(str) {
 
 function formatDisplayDate(iso) {
   if (!iso) return '';
-  const d = new Date(iso + 'T12:00:00');
-  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  // YAML turns an unquoted date into a Date object, a quoted one stays a string
+  const d = iso instanceof Date ? iso : new Date(iso + 'T12:00:00');
+  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 }
 
 function postUrl(slug) {
@@ -75,7 +76,7 @@ function renderHeadBlock(options) {
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="description" content="${escapeHtml(o.description)}" />
-<meta name="theme-color" content="#ffffff" />
+<meta name="theme-color" content="#f5f7fa" />
 <!-- SEO: Replace REPLACE_WITH_GSC_VERIFICATION_CODE before deploy. -->
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-5MY8YQRD74"></script>
@@ -104,9 +105,8 @@ function renderHeadBlock(options) {
 <title>${escapeHtml(o.pageTitle)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css" />
-<link rel="stylesheet" href="/assets/responsive.css" />
 <link rel="stylesheet" href="/assets/css/ui-improvements.css" />`;
 }
 
@@ -132,7 +132,7 @@ function renderCallout(callout) {
           <h4>${escapeHtml(callout.title)}</h4>
           <p>${escapeHtml(callout.text)}</p>
         </div>
-        <a href="${escapeHtml(callout.ctaUrl || '/contact')}" class="btn btn-primary">${escapeHtml(callout.ctaLabel || 'Learn more')} <span class="arrow">→</span></a>
+        <a href="${escapeHtml(callout.ctaUrl || '/contact')}" class="btn btn-primary">${escapeHtml(callout.ctaLabel || 'Learn more')}</a>
       </div>`;
 }
 
@@ -145,16 +145,6 @@ function renderPostHtml(post) {
   const tagsHtml = (d.tags || []).map(function (t) {
     return `<span class="tag">${escapeHtml(t)}</span>`;
   }).join('\n      ');
-
-  function renderH1(d) {
-    const title = d.title || '';
-    const accent = (d.heroAccent || '').trim();
-    if (accent && title.includes(accent)) {
-      const plain = title.replace(accent, '').trim();
-      return `${escapeHtml(plain)} <span class="accent-italic">${escapeHtml(accent)}</span>`;
-    }
-    return escapeHtml(title);
-  }
 
   const keywordsJson = JSON.stringify(d.keywords || []);
   const breadcrumbName = d.breadcrumb || d.title;
@@ -224,7 +214,7 @@ ${renderHeadBlock({
     <div class="article-tags">
       ${tagsHtml}
     </div>
-    <h1>${renderH1(d)}</h1>
+    <h1>${escapeHtml(d.title)}</h1>
     <p class="article-byline">By Wildmind Team · ${formatDisplayDate(d.date)} · ${escapeHtml(d.readTime)}</p>
   </div>
 </section>
@@ -239,7 +229,6 @@ ${renderHeadBlock({
 
 <section>
   <div class="container">
-    <hr class="article-divider">
     <article class="article-body">
 ${bodyHtml.trim()}
 ${renderRelated(d.related)}
@@ -317,8 +306,8 @@ ${renderHeadBlock({
         <li aria-current="page">Blog</li>
       </ol>
     </nav>
-    <span class="section-label">INSIGHTS &AMP; ENGINEERING NOTES</span>
-    <h1>Thinking in <span class="accent-italic">production.</span></h1>
+    <span class="section-label">Insights &amp; engineering notes</span>
+    <h1>Thinking in production</h1>
     <p>Practical writing on AI engineering, enterprise software, and building for the GCC market — from a team that ships real systems, not slide decks.</p>
   </div>
 </section>
@@ -341,13 +330,10 @@ ${cards}
 <section class="cta-section">
   <div class="container">
     <div class="cta-card reveal">
-      <span class="section-label">WORK WITH US</span>
-      <h2>Ready to move from reading to <span class="accent-italic">building?</span></h2>
+      <span class="section-label">Work with us</span>
+      <h2>Ready to move from reading to building?</h2>
       <p>Tell us what you're working on. We respond within one business day — first conversation is free.</p>
-      <a href="/contact" class="btn btn-primary">
-        Start a conversation
-        <span class="arrow">→</span>
-      </a>
+      <a href="/contact" class="btn btn-primary">Start a conversation</a>
     </div>
   </div>
 </section>
